@@ -1,3 +1,34 @@
+# Europa — Historical Repository
+
+> [!IMPORTANT]
+> **This repository is permanently superseded by Aurzola (AUZV).**
+>
+> ## [Download the Aurzola Christmas Alpha — v1.0.0-alpha.1](https://github.com/Xnuva-Blockchain-Project/Aurzola/releases/tag/v1.0.0-alpha.1)
+>
+> Maintained source:
+> https://github.com/Xnuva-Blockchain-Project/Aurzola
+>
+> This historical repository is preserved for archival
+> and provenance purposes only. Do not download or
+> compile its old software for new installations or mining.
+>
+> The current alpha continues the historical blockchain.
+> Back up existing wallets securely before upgrading.
+> No compulsory coin swap is required.
+>
+> The current software is experimental alpha software,
+> not a production-qualified release.
+
+Official project website: https://europazeus.org/
+
+---
+
+## Historical documentation
+
+The original documentation below is retained for
+historical reference. Its development status and software
+instructions are superseded by the current release.
+
 # Europa Core (ERA)
 
 ## Roman heritage rebrand — 25 November 2026
